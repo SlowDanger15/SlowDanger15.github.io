@@ -424,6 +424,29 @@
             }
         }
     </style>
+
+    <!-- Mobile polish + declutter -->
+    <meta name="description" content="Rohan Prasad — Sr Staff Software Engineer (AI/ML) at Palo Alto Networks. AI/ML, generative AI agents, and distributed systems.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <style>
+      html,body{overflow-x:hidden;max-width:100%}
+      img,video{max-width:100%;height:auto}
+      .navbar-nav{flex-wrap:wrap}
+      @media (max-width:768px){
+        .navbar-container{padding:.6rem .9rem;gap:.5rem}
+        .navbar-nav{gap:.15rem;justify-content:center}
+        .nav-link{padding:.55rem .6rem;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+        section,.contact-section,.contact-container{padding-left:1rem!important;padding-right:1rem!important}
+        h1{font-size:clamp(1.9rem,9vw,2.6rem)!important;line-height:1.12}
+        h2{font-size:clamp(1.35rem,6vw,1.9rem)!important}
+        .form-input,.form-textarea{font-size:16px!important} /* prevents iOS zoom on focus */
+        .form-submit,.contact-method{min-height:48px}
+        .social-links-large,.social-links{gap:.75rem;flex-wrap:wrap}
+      }
+      @media (prefers-reduced-motion:reduce){
+        *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+      }
+    </style>
 </head>
 <body>
     <!-- Loading Screen -->
@@ -481,17 +504,8 @@
                 </p>
 
                 <div class="contact-methods">
-                    <a href="mailto:rohanprasad@example.com" class="contact-method">
-                        <div class="contact-method-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-method-text">
-                            <h3>Email</h3>
-                            <p>rohanprasad@example.com</p>
-                        </div>
-                    </a>
 
-                    <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" class="contact-method">
+                    <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" rel="noopener noreferrer" class="contact-method">
                         <div class="contact-method-icon">
                             <i class="fab fa-linkedin-in"></i>
                         </div>
@@ -501,7 +515,7 @@
                         </div>
                     </a>
 
-                    <a href="https://github.com/SlowDanger15" target="_blank" class="contact-method">
+                    <a href="https://github.com/SlowDanger15" target="_blank" rel="noopener noreferrer" class="contact-method">
                         <div class="contact-method-icon">
                             <i class="fab fa-github"></i>
                         </div>
@@ -515,16 +529,16 @@
                 <div class="social-links-section">
                     <h3>Follow Me</h3>
                     <div class="social-links-large">
-                        <a href="https://github.com/SlowDanger15" target="_blank" class="social-link-large" aria-label="GitHub">
+                        <a href="https://github.com/SlowDanger15" target="_blank" rel="noopener noreferrer" class="social-link-large" aria-label="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
-                        <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" class="social-link-large" aria-label="LinkedIn">
+                        <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" rel="noopener noreferrer" class="social-link-large" aria-label="LinkedIn">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="https://x.com/_rohan06_" target="_blank" class="social-link-large" aria-label="Twitter">
+                        <a href="https://x.com/_rohan06_" target="_blank" rel="noopener noreferrer" class="social-link-large" aria-label="Twitter">
                             <i class="fab fa-twitter"></i>
                         </a>
-                        <a href="https://instagram.com/" target="_blank" class="social-link-large" aria-label="Instagram">
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link-large" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </div>
@@ -540,7 +554,8 @@
 
                     <div class="form-message" id="formMessage"></div>
 
-                    <form id="contactForm" onsubmit="validateForm(event)">
+                    <form id="contactForm" onsubmit="validateForm(event)" novalidate>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                         <div class="form-group">
                             <label class="form-label" for="name">Name</label>
                             <input
@@ -558,7 +573,7 @@
                                 type="email"
                                 class="form-input"
                                 id="email"
-                                placeholder="your.email@example.com"
+                                placeholder="you@example.com"
                                 required
                             >
                         </div>
@@ -594,19 +609,6 @@
             </div>
         </div>
 
-        <!-- Resume Download -->
-        <div class="section-container" style="max-width: 600px; margin: 3rem auto 0;">
-            <div class="resume-section reveal-scale">
-                <h3>Want to Know More?</h3>
-                <p>Download my resume to learn more about my experience and skills.</p>
-                <a href="files/Rohan_Prasad_s_Resume.pdf" class="btn-resume" download>
-                    <i class="fas fa-download"></i>
-                    <span>Download Resume</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
     <!-- Back to Top Button -->
     <button class="back-to-top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
@@ -614,7 +616,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2025 Rohan Prasad | <a href="https://github.com/SlowDanger15" target="_blank">GitHub</a> | <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank">LinkedIn</a></p>
+        <p>&copy; 2026 Rohan Prasad | <a href="https://github.com/SlowDanger15" target="_blank" rel="noopener noreferrer">GitHub</a> | <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
     </footer>
 
     <!-- Shared Scripts -->

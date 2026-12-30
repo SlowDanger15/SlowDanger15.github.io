@@ -247,6 +247,29 @@
             }
         }
     </style>
+
+    <!-- Mobile polish + declutter -->
+    <meta name="description" content="Rohan Prasad — Sr Staff Software Engineer (AI/ML) at Palo Alto Networks. AI/ML, generative AI agents, and distributed systems.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <style>
+      html,body{overflow-x:hidden;max-width:100%}
+      img,video{max-width:100%;height:auto}
+      .navbar-nav{flex-wrap:wrap}
+      @media (max-width:768px){
+        .navbar-container{padding:.6rem .9rem;gap:.5rem}
+        .navbar-nav{gap:.15rem;justify-content:center}
+        .nav-link{padding:.55rem .6rem;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+        section,.contact-section,.contact-container{padding-left:1rem!important;padding-right:1rem!important}
+        h1{font-size:clamp(1.9rem,9vw,2.6rem)!important;line-height:1.12}
+        h2{font-size:clamp(1.35rem,6vw,1.9rem)!important}
+        .form-input,.form-textarea{font-size:16px!important} /* prevents iOS zoom on focus */
+        .form-submit,.contact-method{min-height:48px}
+        .social-links-large,.social-links{gap:.75rem;flex-wrap:wrap}
+      }
+      @media (prefers-reduced-motion:reduce){
+        *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+      }
+    </style>
 </head>
 <body>
     <!-- Loading Screen -->
@@ -336,7 +359,7 @@
 
             <div class="certifications-grid stagger-grid">
                 <!-- NVIDIA -->
-                <a href="https://learn.nvidia.com/certificates?id=uR6VslC1Ro-pgtnCZS5DxA" target="_blank" class="cert-card reveal">
+                <a href="https://learn.nvidia.com/certificates?id=uR6VslC1Ro-pgtnCZS5DxA" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/nvidia.png" alt="NVIDIA Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -349,7 +372,7 @@
                 </a>
 
                 <!-- DeepLearning.AI -->
-                <a href="https://learn.deeplearning.ai/accomplishments/93bb1d81-097c-4698-bf82-4d2768a41efd?usp=sharing" target="_blank" class="cert-card reveal">
+                <a href="https://learn.deeplearning.ai/accomplishments/93bb1d81-097c-4698-bf82-4d2768a41efd?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/deeplearninai.png" alt="Deep Learning Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -362,7 +385,7 @@
                 </a>
 
                 <!-- Coursera -->
-                <a href="https://learn.deeplearning.ai/accomplishments/93bb1d81-097c-4698-bf82-4d2768a41efd?usp=sharing" target="_blank" class="cert-card reveal">
+                <a href="https://learn.deeplearning.ai/accomplishments/93bb1d81-097c-4698-bf82-4d2768a41efd?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/coursera.png" alt="Coursera Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -375,7 +398,7 @@
                 </a>
 
                 <!-- Udemy -->
-                <a href="https://www.udemy.com/certificate/UC-d64ef0c4-ca05-45f6-9eb9-92c24c34c869/" target="_blank" class="cert-card reveal">
+                <a href="https://www.udemy.com/certificate/UC-d64ef0c4-ca05-45f6-9eb9-92c24c34c869/" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/udemy.png" alt="Udemy Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -388,7 +411,7 @@
                 </a>
 
                 <!-- Kaggle -->
-                <a href="https://coursera.org/ibm_ds_certificate" target="_blank" class="cert-card reveal">
+                <a href="https://coursera.org/ibm_ds_certificate" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/kaggle.png" alt="Kaggle Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -401,7 +424,7 @@
                 </a>
 
                 <!-- Google -->
-                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/A7NPTWHKBGB4" target="_blank" class="cert-card reveal">
+                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/A7NPTWHKBGB4" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/google.png" alt="Google Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -414,7 +437,7 @@
                 </a>
 
                 <!-- LinkedIn -->
-                <a href="https://coursera.org/ibm_ds_certificate" target="_blank" class="cert-card reveal">
+                <a href="https://coursera.org/ibm_ds_certificate" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/linkedin.png" alt="LinkedIn Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -427,7 +450,7 @@
                 </a>
 
                 <!-- Oracle -->
-                <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=426019220F0BD10F0DBAFC7EECF7BE472270FDC69316327E0249A0E0A1BEA052" target="_blank" class="cert-card reveal">
+                <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=426019220F0BD10F0DBAFC7EECF7BE472270FDC69316327E0249A0E0A1BEA052" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/oracle.png" alt="Oracle Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -440,7 +463,7 @@
                 </a>
 
                 <!-- Canvas -->
-                <a href="https://au.badgr.com/public/assertions/w3WWIo6ST82NdM1nPwSdlQ" target="_blank" class="cert-card reveal">
+                <a href="https://au.badgr.com/public/assertions/w3WWIo6ST82NdM1nPwSdlQ" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
                     <img src="images/certifications/canvas.png" alt="Canvas Certification">
                     <div class="cert-overlay">
                         <h4>View Certificate</h4>
@@ -462,7 +485,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2025 Rohan Prasad | <a href="https://github.com/SlowDanger15" target="_blank">GitHub</a> | <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank">LinkedIn</a></p>
+        <p>&copy; 2026 Rohan Prasad | <a href="https://github.com/SlowDanger15" target="_blank" rel="noopener noreferrer">GitHub</a> | <a href="https://linkedin.com/in/rohanprasad7976199/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
     </footer>
 
     <!-- Shared Scripts -->
