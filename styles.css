@@ -1175,12 +1175,39 @@ section {
 }
 
 @media (max-width: 768px) {
+    .navbar {
+        height: auto;
+    }
+
     .navbar-container {
-        padding: 0 1rem;
+        padding: 0.5rem 0.75rem;
+        flex-wrap: wrap;
+        row-gap: 0.25rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.4rem;
     }
 
     .navbar-nav {
-        display: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 0.15rem;
+        padding-bottom: 0.35rem;
+    }
+
+    .nav-link {
+        padding: 0.55rem 0.65rem;
+        font-size: 0.9rem;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    body {
+        padding-top: 7.5rem;
     }
 
     .section-title {
