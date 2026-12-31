@@ -248,6 +248,13 @@
                 font-size: 1.4rem;
             }
         }
+
+      .role-progression{margin-top:1rem;border-left:2px solid rgba(0,255,255,.25);padding-left:1.4rem;display:flex;flex-direction:column;gap:1.4rem}
+      .role-entry{position:relative}
+      .role-entry::before{content:'';position:absolute;left:calc(-1.4rem - 7px);top:.35rem;width:12px;height:12px;border-radius:50%;background:rgba(10,10,15,1);border:2px solid rgba(0,255,255,.45)}
+      .role-entry.current::before{background:var(--neon-cyan,#00ffff);border-color:var(--neon-cyan,#00ffff);box-shadow:0 0 12px rgba(0,255,255,.7)}
+      .role-entry h4{margin:0;font-size:1.1rem}
+      .role-duration{display:block;opacity:.75;font-size:.92rem;margin:.2rem 0 .4rem}
     </style>
 
     <!-- Mobile polish + declutter -->
@@ -335,16 +342,26 @@
                     <div class="card-content">
                         <div class="card-header">
                             <div>
-                                <h3>Sr Staff Software Engineer (AI/ML)</h3>
-                                <span class="company">Palo Alto Networks</span>
+                                <h3>Palo Alto Networks</h3>
+                                <span class="company">Full-time</span>
                             </div>
                             <span class="duration">June 2025 – Present</span>
                         </div>
-                        <div class="card-body">
-                            <ul>
-                                <li>Working on Generative AI Copilots for business use cases.</li>
-                                <li>Developing AI Agents and working closely with RAG (Retrieval-Augmented Generation).</li>
-                            </ul>
+                        <div class="role-progression">
+                            <div class="role-entry current">
+                                <h4>Sr Staff Software Engineer (AI/ML)</h4>
+                                <span class="role-duration">October 2026 – Present</span>
+                            </div>
+                            <div class="role-entry">
+                                <h4>Staff Software Engineer (AI/ML)</h4>
+                                <span class="role-duration">June 2025 – September 2026</span>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>Working on Generative AI Copilots for business use cases.</li>
+                                        <li>Developing AI Agents and working closely with RAG (Retrieval-Augmented Generation).</li>
+                                    </ul>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
