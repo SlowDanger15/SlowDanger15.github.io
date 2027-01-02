@@ -1,4 +1,6 @@
 
+const tt=document.getElementById('theme-toggle');
+if(tt)tt.addEventListener('click',()=>{const h=document.documentElement;const next=h.dataset.theme==='light'?'dark':'light';if(next==='light')h.dataset.theme='light';else delete h.dataset.theme;try{localStorage.setItem('theme',next)}catch(e){}});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.f;document.querySelectorAll('.proj').forEach(p=>p.style.display=(f==='all'||p.dataset.cat===f)?'':'none')});
