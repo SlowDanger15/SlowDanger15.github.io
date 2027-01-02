@@ -26,7 +26,11 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--header-bg);ba
 .links a:hover{color:var(--text);background:var(--hover)}
 .links a.active{color:var(--on-text);background:var(--text)}
 main{padding-top:64px}
-.hero{padding:110px 0 80px;border-bottom:1px solid var(--line);position:relative}
+.hero{padding:110px 0 80px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center}
+#chrome-loop{width:100%;aspect-ratio:1;max-width:480px;justify-self:end;position:relative}
+#chrome-loop canvas{display:block;width:100%;height:100%}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}#chrome-loop{justify-self:center;max-width:340px;order:-1;margin-bottom:-30px}}
 .hero .kicker{color:var(--accent)}
 h1{font-size:clamp(2.9rem,7.5vw,5.6rem);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:22px 0}
 h1 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
